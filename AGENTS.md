@@ -129,7 +129,7 @@ Most formatting and common issues are automatically fixed by Oxlint + Oxfmt. Run
 
 ## Cursor Cloud specific instructions
 
-This repo is a single **Astro 6** website (`vbc-website`, Fresno Victory Baptist Church) deployed to Cloudflare Workers via the `@astrojs/cloudflare` adapter. The only long-running local service is the Astro/Wrangler dev server; sermons are stored in Cloudflare D1 and synced daily from YouTube.
+This repo is a single **Astro 6** website (`fresnovictory-website`, Fresno Victory Baptist Church) deployed to Cloudflare Workers via the `@astrojs/cloudflare` adapter. The only long-running local service is the Astro/Wrangler dev server; sermons are stored in Cloudflare D1 and synced daily from YouTube.
 
 - Package manager is **pnpm** (see `pnpm-lock.yaml` / `.npmrc` with `node-linker=hoisted`). Dependencies are refreshed automatically by the startup update script (`pnpm install`).
 - Run the dev server with `pnpm dev` — serves at `http://localhost:4321/`. Standard scripts live in `package.json` (`dev`, `build`, `preview`, `check`, `fix`, `generate-types`).
