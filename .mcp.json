@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "doop": {
+      "type": "http",
+      "url": "https://doop-canvas.exe.xyz/mcp",
+      "headersHelper": "cat \"$HOME/.config/doop/headers.json\""
+    }
+  }
+}

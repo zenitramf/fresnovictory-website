@@ -106,3 +106,13 @@ Setup:
 3. Store the **secret key**: `pnpm exec wrangler secret put TURNSTILE_SECRET_KEY`. Set it before deploying, or every submission is rejected.
 
 Locally, `astro dev` uses Cloudflare's always-pass test keys, so no setup is needed. To test a production build on localhost, add `localhost` to the widget's hostnames, or build with the test site key (`PUBLIC_TURNSTILE_SITE_KEY=1x00000000000000000000AA`) and put the test secret in `.dev.vars`.
+
+## Doop MCP
+
+Codex and Claude Code use the same local credentials for Doop. On a new machine, create a key in [Doop integrations](https://doop-canvas.exe.xyz/integrations). Save the following JSON in `~/.config/doop/headers.json`, replacing the placeholder with your key.
+
+```json
+{ "Authorization": "Bearer YOUR_DOOP_KEY" }
+```
+
+Run `chmod 600 ~/.config/doop/headers.json` and start a new session in this repository. Approve the project MCP server if prompted.

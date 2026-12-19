@@ -1,0 +1,3 @@
+[mcp_servers.doop]
+url = "https://doop-canvas.exe.xyz/mcp"
+http_headers_helper = 'cat "$HOME/.config/doop/headers.json"'
